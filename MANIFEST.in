@@ -1,0 +1,3 @@
+include README.md SECURITY.md CHANGELOG.md docs/guide.md tests/test_preview.py
+include examples/01_quickstart.py examples/02_duplicate_order.py examples/03_shared_budget.py examples/04_payment_recovery.py examples/05_audit.py
+include docs/comparison.md docs/incidents.md docs/FAQ.md examples/00_recovery.py tests/test_wheel.py

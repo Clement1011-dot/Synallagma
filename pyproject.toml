@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synallagma-preview"
+version = "0.1.0a3"
+authors = [{name = "Shuhan Xiao"}]
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+description = "An experimental Python engine for reliable AI agent transactions, spending control, and crash recovery."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+classifiers = ["Private :: Do Not Upload"]
+
+[project.optional-dependencies]
+x402 = ["x402[evm,httpx]==2.31.0", "httpx==0.29.0"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["synallagma", "synallagma.adapters", "synallagma.adapters.x402"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+synallagma = ["001.sql", "002.sql", "003.sql", "004.sql"]
